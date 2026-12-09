@@ -12,11 +12,11 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 3 Meldungen
+* [2026](meldungen/2026/index.md) - 4 Meldungen
 
 # Nach Entität
 
-* Bundesamt für Gesundheit (BAG) - 1 Meldung
+* Bundesamt für Gesundheit (BAG) - 2 Meldungen
 * SWICA - 1 Meldung
 * test-versicheurng - 1 Meldung
 
