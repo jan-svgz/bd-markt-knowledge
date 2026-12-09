@@ -6,3 +6,4 @@
 * **Hinzugefügt**: [Bundesrat genehmigt erste Revision von TARDOC und Ambulanten Pauschalen](meldungen/2026/2026-11-11-bag-bundesrat-genehmigt-erste-revision-von-tardoc-und-ambulanten.md)
 * **Hinzugefügt**: [Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027](meldungen/2026/2026-11-25-bag-gesundheitswesen-neue-regeln-bei-referenztarifen-apotheken.md)
 * **Hinzugefügt**: [Monitoring der Kostenentwicklung in der Krankenversicherung](meldungen/2026/2026-11-06-bag-monitoring-der-kostenentwicklung-in-der-krankenversicherung.md)
+* **Hinzugefügt**: [Die Behandlung von Menschen mit ADHS soll verbessert werden](meldungen/2026/2026-11-25-bag-die-behandlung-von-menschen-mit-adhs-soll-verbessert-werden.md)
