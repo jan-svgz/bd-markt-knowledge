@@ -3,21 +3,21 @@ type: meldung
 title: Monitoring der Kostenentwicklung in der Krankenversicherung
 description: "Das Bundesamt für Gesundheit (BAG) hat am 6. November 2026 aktuelle Zahlen zum Monitoring der Kostenentwicklung in der Krankenversicherung veröffentlicht."
 resource: "https://www.admin.ch/de/newnsb/Und0pXNIHh9v"
-tags: []
+tags: [underwriting]
 generated:
   by: "process:gemini-3.8-flash"
   at: "2026-12-01T19:49:02+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-08T21:09:30+01:00"
+  at: "2026-12-09T18:24:05+01:00"
 x-bdmarkt-id: bag-Und0pXNIHh9v
 x-bdmarkt-fassung: "sha256:8897066326d0d5ed725ed089995a5828830db3ce977ffaf5065562ed6e919525"
 x-bdmarkt-quelle: bag
 x-bdmarkt-datum: "2026-11-06"
 x-bdmarkt-meldungsart: rechtsetzung
 x-bdmarkt-hauptentitaet: bag
-x-bdmarkt-entitaeten: []
-x-bdmarkt-themenfelder: []
+x-bdmarkt-entitaeten: [gemeinsame-einrichtung-kvg]
+x-bdmarkt-themenfelder: [underwriting]
 x-bdmarkt-fristen: []
 x-bdmarkt-relevanz_typ: Information
 x-bdmarkt-verlinkte_dokumente:
@@ -28,16 +28,16 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "36e7bf8adc20"
     kontext_fassung: a357d9d36ae7
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-09"
 ---
 
 # Monitoring der Kostenentwicklung in der Krankenversicherung
 
-**Information** · Bundesamt für Gesundheit · 06.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/Und0pXNIHh9v>)
+**Information** · Bundesamt für Gesundheit · 06.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/Und0pXNIHh9v>) · überarbeitet am 09.12.2026
 
-**Hauptentität:** Bundesamt für Gesundheit (BAG)
+**Hauptentität:** Bundesamt für Gesundheit (BAG) · **Weitere:** Gemeinsame Einrichtung KVG · **Themen:** Antragsprüfung, Risikoprüfung, Aufnahme
 
-> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 08.12.2026 durch Jan Scheidegger.
+> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 09.12.2026 durch Jan Scheidegger.
 
 ## Bedeutung für Centris
 

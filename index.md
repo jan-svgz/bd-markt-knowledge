@@ -17,9 +17,11 @@ Development geprüft.
 # Nach Entität
 
 * Bundesamt für Gesundheit (BAG) - 3 Meldungen
+* Gemeinsame Einrichtung KVG - 1 Meldung
 * SWICA - 1 Meldung
 * test-versicheurng - 1 Meldung
 
 # Nach Thema
 
+* Antragsprüfung, Risikoprüfung, Aufnahme - 1 Meldung
 * Bestandsverwaltung, Kundenportale, Apps, Self-Service, Kommunikation mit Versicherten - 1 Meldung
