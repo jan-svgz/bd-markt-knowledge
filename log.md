@@ -13,3 +13,4 @@
 * **Entfernt**: Bundesrat will ganzheitliche Suchtprävention verbessern (meldungen/2026/2026-11-18-bag-bundesrat-will-ganzheitliche-suchtpraevention-verbessern.md)
 * **Hinzugefügt**: [Bundesrat will ganzheitliche Suchtprävention verbessern](meldungen/2026/2026-11-18-bag-bundesrat-will-ganzheitliche-suchtpraevention-verbessern.md)
 * **Hinzugefügt**: [Kooperationsmöglichkeiten mit der Europäischen Union bei der Versorgung mit Arzneimitteln](meldungen/2026/2026-11-18-bag-kooperationsmoeglichkeiten-mit-der-europaeischen-union-bei.md)
+* **Hinzugefügt**: [Dritter Monitoringbericht zur Neuregelung der psychologischen Psychotherapie: Kostenanstieg hat sich verlangsamt](meldungen/2026/2026-11-02-bag-dritter-monitoringbericht-zur-neuregelung-der.md)
