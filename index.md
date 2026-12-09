@@ -12,10 +12,13 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 1 Meldung
+* [2026](meldungen/2026/index.md) - 2 Meldungen
 
 # Nach Entität
 
+* SWICA - 1 Meldung
 * test-versicheurng - 1 Meldung
 
 # Nach Thema
+
+* Bestandsverwaltung, Kundenportale, Apps, Self-Service, Kommunikation mit Versicherten - 1 Meldung
