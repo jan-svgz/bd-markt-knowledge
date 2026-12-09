@@ -9,3 +9,4 @@
 * **Hinzugefügt**: [Die Behandlung von Menschen mit ADHS soll verbessert werden](meldungen/2026/2026-11-25-bag-die-behandlung-von-menschen-mit-adhs-soll-verbessert-werden.md)
 * **Überarbeitet**: [Monitoring der Kostenentwicklung in der Krankenversicherung](meldungen/2026/2026-11-06-bag-monitoring-der-kostenentwicklung-in-der-krankenversicherung.md)
 * **Entfernt**: Monitoring der Kostenentwicklung in der Krankenversicherung (meldungen/2026/2026-11-06-bag-monitoring-der-kostenentwicklung-in-der-krankenversicherung.md)
+* **Hinzugefügt**: [Bundesrat will ganzheitliche Suchtprävention verbessern](meldungen/2026/2026-11-18-bag-bundesrat-will-ganzheitliche-suchtpraevention-verbessern.md)
