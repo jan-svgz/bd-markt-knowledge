@@ -3,6 +3,7 @@
 ## 2026-12-10
 
 * **Überarbeitet**: [Die Behandlung von Menschen mit ADHS soll verbessert werden](meldungen/2026/2026-11-25-bag-die-behandlung-von-menschen-mit-adhs-soll-verbessert-werden.md)
+* **Überarbeitet**: [Dritter Monitoringbericht zur Neuregelung der psychologischen Psychotherapie: Kostenanstieg hat sich verlangsamt](meldungen/2026/2026-11-02-bag-dritter-monitoringbericht-zur-neuregelung-der.md)
 
 ## 2026-12-09
 

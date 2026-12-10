@@ -9,7 +9,7 @@ generated:
   at: "2026-12-01T19:49:50+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-09T19:28:58+01:00"
+  at: "2026-12-10T11:12:32+01:00"
 x-bdmarkt-id: bag-iVdIz68Th17U
 x-bdmarkt-fassung: "sha256:d170256115324e57dcfe7e00c04bd588fa88bb9fe78b30ea25f08a9af2c5cb8f"
 x-bdmarkt-quelle: bag
@@ -19,7 +19,7 @@ x-bdmarkt-hauptentitaet: bag
 x-bdmarkt-entitaeten: []
 x-bdmarkt-themenfelder: []
 x-bdmarkt-fristen: []
-x-bdmarkt-relevanz_typ: Information
+x-bdmarkt-relevanz_typ: Risiko
 x-bdmarkt-verlinkte_dokumente:
 - "https://www.bag.admin.ch/de/neuregelung-der-psychologischen-psychotherapie-ab-1-juli-2022"
 - "https://www.bag.admin.ch/de/monitoring-im-bag"
@@ -29,16 +29,16 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "36e7bf8adc20"
     kontext_fassung: a357d9d36ae7
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-10"
 ---
 
 # Dritter Monitoringbericht zur Neuregelung der psychologischen Psychotherapie: Kostenanstieg hat sich verlangsamt
 
-**Information** · Bundesamt für Gesundheit · 02.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/iVdIz68Th17U>)
+**Risiko** (von BD überarbeitet) · Bundesamt für Gesundheit · 02.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/iVdIz68Th17U>) · überarbeitet am 10.12.2026
 
 **Hauptentität:** Bundesamt für Gesundheit (BAG)
 
-> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 09.12.2026 durch Jan Scheidegger.
+> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 10.12.2026 durch Jan Scheidegger.
 
 ## Kernaussagen
 
