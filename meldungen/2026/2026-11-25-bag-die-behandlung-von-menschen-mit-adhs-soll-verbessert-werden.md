@@ -9,7 +9,7 @@ generated:
   at: "2026-12-01T19:43:53+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-08T21:13:05+01:00"
+  at: "2026-12-10T11:12:27+01:00"
 x-bdmarkt-id: bag-Ut5jylXnwYTu
 x-bdmarkt-fassung: "sha256:b2e076837f514c071a465e777981f84edb512c4515330893fd7fdcf3d91225c4"
 x-bdmarkt-quelle: bag
@@ -19,7 +19,7 @@ x-bdmarkt-hauptentitaet: bag
 x-bdmarkt-entitaeten: []
 x-bdmarkt-themenfelder: []
 x-bdmarkt-fristen: []
-x-bdmarkt-relevanz_typ: Information
+x-bdmarkt-relevanz_typ: Chance
 x-bdmarkt-verlinkte_dokumente:
 - "https://www.bag.admin.ch/de/adhs"
 - "https://www.bag.admin.ch/de/bundesratsberichte"
@@ -28,16 +28,16 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "36e7bf8adc20"
     kontext_fassung: a357d9d36ae7
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-10"
 ---
 
 # Die Behandlung von Menschen mit ADHS soll verbessert werden
 
-**Information** · Bundesamt für Gesundheit · 25.11.2026 · Studie/Bericht · [Originalmeldung](<https://www.admin.ch/de/newnsb/Ut5jylXnwYTu>)
+**Chance** (von BD überarbeitet) · Bundesamt für Gesundheit · 25.11.2026 · Studie/Bericht · [Originalmeldung](<https://www.admin.ch/de/newnsb/Ut5jylXnwYTu>) · überarbeitet am 10.12.2026
 
 **Hauptentität:** Bundesamt für Gesundheit (BAG)
 
-> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 08.12.2026 durch Jan Scheidegger.
+> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 10.12.2026 durch Jan Scheidegger.
 
 ## Bedeutung für Centris
 
