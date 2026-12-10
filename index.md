@@ -16,10 +16,14 @@ Development geprüft.
 
 # Nach Entität
 
-* Bundesamt für Gesundheit (BAG) - 5 Meldungen
-* SWICA - 1 Meldung
+* Bundesamt für Gesundheit (BAG) - 4 Meldungen
+* SWICA - 2 Meldungen
+* KVV - 1 Meldung
+* SwissDRG - 1 Meldung
 * test-versicheurng - 1 Meldung
 
 # Nach Thema
 
+* Antragsprüfung, Risikoprüfung, Aufnahme - 1 Meldung
 * Bestandsverwaltung, Kundenportale, Apps, Self-Service, Kommunikation mit Versicherten - 1 Meldung
+* Prämieninkasso, Zahlungsausstände, Betreibungen, Prämienverbilligung - 1 Meldung

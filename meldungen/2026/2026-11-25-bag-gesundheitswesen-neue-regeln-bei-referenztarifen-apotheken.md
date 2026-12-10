@@ -3,21 +3,21 @@ type: meldung
 title: "Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027"
 description: "Der Bundesrat hat am 25. November 2026 beschlossen, mehrere Massnahmen aus dem Kostendämpfungspaket 2 mit Änderungen in KVG, KVV, IVG und IVV per 1. Januar 2027 in Kraft zu setzen."
 resource: "https://www.admin.ch/de/newnsb/s9YnGAWYCA0X"
-tags: []
+tags: [underwriting, inkasso]
 generated:
   by: "process:gemini-3.8-flash"
   at: "2026-12-01T19:43:04+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-10T11:14:21+01:00"
+  at: "2026-12-10T11:15:58+01:00"
 x-bdmarkt-id: bag-s9YnGAWYCA0X
 x-bdmarkt-fassung: "sha256:42ba2e0ade8b74b1fc5e6cf11ed31a75c79147ac140fcd4b904213bcca4dfa1f"
 x-bdmarkt-quelle: bag
 x-bdmarkt-datum: "2026-11-25"
 x-bdmarkt-meldungsart: rechtsetzung
-x-bdmarkt-hauptentitaet: bag
-x-bdmarkt-entitaeten: []
-x-bdmarkt-themenfelder: []
+x-bdmarkt-hauptentitaet: kvv
+x-bdmarkt-entitaeten: [swica, swissdrg]
+x-bdmarkt-themenfelder: [underwriting, inkasso]
 x-bdmarkt-fristen:
 - datum: "2027-01-01"
   beschreibung: Inkrafttreten der KVG-, KVV-, IVG- und IVV-Änderungen zu Mutterschaftsleistungen, Apothekenabrechnung und elektronischer Rechnungsstellung in der IV
@@ -39,7 +39,7 @@ x-bdmarkt-ueberarbeitet_am: "2026-12-10"
 
 **Handlungsbedarf** · Bundesamt für Gesundheit · 25.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/s9YnGAWYCA0X>) · überarbeitet am 10.12.2026
 
-**Hauptentität:** Bundesamt für Gesundheit (BAG)
+**Hauptentität:** KVV · **Weitere:** SWICA, SwissDRG · **Themen:** Antragsprüfung, Risikoprüfung, Aufnahme; Prämieninkasso, Zahlungsausstände, Betreibungen, Prämienverbilligung
 
 > KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 10.12.2026 durch Jan Scheidegger.
 
