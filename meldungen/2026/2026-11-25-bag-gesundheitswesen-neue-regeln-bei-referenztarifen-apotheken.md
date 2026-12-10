@@ -9,7 +9,7 @@ generated:
   at: "2026-12-01T19:43:04+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-08T20:46:20+01:00"
+  at: "2026-12-10T11:14:21+01:00"
 x-bdmarkt-id: bag-s9YnGAWYCA0X
 x-bdmarkt-fassung: "sha256:42ba2e0ade8b74b1fc5e6cf11ed31a75c79147ac140fcd4b904213bcca4dfa1f"
 x-bdmarkt-quelle: bag
@@ -32,16 +32,16 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "36e7bf8adc20"
     kontext_fassung: a357d9d36ae7
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-10"
 ---
 
 # Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027
 
-**Handlungsbedarf** · Bundesamt für Gesundheit · 25.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/s9YnGAWYCA0X>)
+**Handlungsbedarf** · Bundesamt für Gesundheit · 25.11.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/s9YnGAWYCA0X>) · überarbeitet am 10.12.2026
 
 **Hauptentität:** Bundesamt für Gesundheit (BAG)
 
-> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 08.12.2026 durch Jan Scheidegger.
+> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 10.12.2026 durch Jan Scheidegger.
 
 ## Bedeutung für Centris
 
@@ -82,6 +82,13 @@ x-bdmarkt-ueberarbeitet_am:
 
 - <https://www.bag.admin.ch/de/kvg-anderung-massnahmen-zur-kostendaempfung-paket-2>
 - <https://www.bag.admin.ch/de/krankenversicherung-abgeschlossene-rechtsetzungsprojekte#Kostend%C3%A4mpfung->
+
+<details>
+<summary>Begründung von BD</summary>
+
+TEST
+
+</details>
 
 <details>
 <summary>Originaltext</summary>

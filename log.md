@@ -4,6 +4,7 @@
 
 * **Überarbeitet**: [Die Behandlung von Menschen mit ADHS soll verbessert werden](meldungen/2026/2026-11-25-bag-die-behandlung-von-menschen-mit-adhs-soll-verbessert-werden.md)
 * **Überarbeitet**: [Dritter Monitoringbericht zur Neuregelung der psychologischen Psychotherapie: Kostenanstieg hat sich verlangsamt](meldungen/2026/2026-11-02-bag-dritter-monitoringbericht-zur-neuregelung-der.md)
+* **Überarbeitet**: [Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027](meldungen/2026/2026-11-25-bag-gesundheitswesen-neue-regeln-bei-referenztarifen-apotheken.md)
 
 ## 2026-12-09
 
