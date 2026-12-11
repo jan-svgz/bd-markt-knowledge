@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-11
+
+* **Hinzugefügt**: [Krankenversicherung: Bundesrat schlägt Anpassungsmechanismus für Mindestfranchise vor](meldungen/2026/2026-12-04-bag-krankenversicherung-bundesrat-schlaegt-anpassungsmechanismus.md)
+
 ## 2026-12-10
 
 * **Überarbeitet**: [Die Behandlung von Menschen mit ADHS soll verbessert werden](meldungen/2026/2026-11-25-bag-die-behandlung-von-menschen-mit-adhs-soll-verbessert-werden.md)
