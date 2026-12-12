@@ -12,14 +12,17 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 1 Meldung
+* [2026](meldungen/2026/index.md) - 2 Meldungen
 
 # Nach Entität
 
-* Bund und Kantone - 1 Meldung
+* Bund und Kantone - 2 Meldungen
 * KVV - 1 Meldung
+* prio.swiss - 1 Meldung
+* Spitäler - 1 Meldung
+* SwissDRG - 1 Meldung
 
 # Nach Thema
 
+* Tarife und Abrechnung mit Leistungserbringern - 2 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 1 Meldung
-* Tarife und Abrechnung mit Leistungserbringern - 1 Meldung

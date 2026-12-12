@@ -1,3 +1,4 @@
 # Meldungen 2026
 
+* [Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich](2026-12-11-bag-bundesrat-genehmigt-weiterentwicklung-von-zwei.md) - 11.12.2026 · Bundesamt für Gesundheit · Handlungsbedarf · Der Bundesrat hat am 11. Dezember 2026 die Weiterentwicklung der stationären Tarifstrukturen SwissDRG (Version 16.0) und ST Reha (Version 4.0) genehmigt.
 * [Bundesrat will Rahmenbedingungen für Lifesciences in der Schweiz stärken](2026-12-11-bag-bundesrat-will-rahmenbedingungen-fuer-lifesciences-in-der.md) - 11.12.2026 · Bundesamt für Gesundheit · Information · Der Bundesrat hat am 11. Dezember 2026 den Bericht einer gemeinsamen Arbeitsgruppe von Bund, Kantonen und Industrie zur Stärkung des Lifesciences-Standorts Schweiz mit 60 Empfehlungen zur Kenntnis genommen.
