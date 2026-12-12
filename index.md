@@ -12,20 +12,21 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 4 Meldungen
+* [2026](meldungen/2026/index.md) - 5 Meldungen
 
 # Nach Entität
 
-* Bund und Kantone - 3 Meldungen
+* Bund und Kantone - 4 Meldungen
 * KVG - 2 Meldungen
 * KVV - 2 Meldungen
 * Bundesamt für Gesundheit (BAG) - 1 Meldung
 * prio.swiss - 1 Meldung
 * Spitäler - 1 Meldung
 * SwissDRG - 1 Meldung
+* TARDOC und ambulante Pauschalen - 1 Meldung
 
 # Nach Thema
 
-* Tarife und Abrechnung mit Leistungserbringern - 4 Meldungen
-* Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 2 Meldungen
+* Tarife und Abrechnung mit Leistungserbringern - 5 Meldungen
+* Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 3 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 1 Meldung
