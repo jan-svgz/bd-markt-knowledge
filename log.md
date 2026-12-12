@@ -6,3 +6,4 @@
 * **Hinzugefügt**: [Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich](meldungen/2026/2026-12-11-bag-bundesrat-genehmigt-weiterentwicklung-von-zwei.md)
 * **Überarbeitet**: [Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich](meldungen/2026/2026-12-11-bag-bundesrat-genehmigt-weiterentwicklung-von-zwei.md)
 * **Hinzugefügt**: [KLV-Revision: Grundversicherung vergütet künftig mehr Leistungen von Hebammen](meldungen/2026/2026-12-01-bag-klv-revision-grundversicherung-verguetet-kuenftig-mehr.md)
+* **Hinzugefügt**: [Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027](meldungen/2026/2026-11-25-bag-gesundheitswesen-neue-regeln-bei-referenztarifen-apotheken.md)
