@@ -5,3 +5,4 @@
 * **Hinzugefügt**: [Bundesrat will Rahmenbedingungen für Lifesciences in der Schweiz stärken](meldungen/2026/2026-12-11-bag-bundesrat-will-rahmenbedingungen-fuer-lifesciences-in-der.md)
 * **Hinzugefügt**: [Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich](meldungen/2026/2026-12-11-bag-bundesrat-genehmigt-weiterentwicklung-von-zwei.md)
 * **Überarbeitet**: [Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich](meldungen/2026/2026-12-11-bag-bundesrat-genehmigt-weiterentwicklung-von-zwei.md)
+* **Hinzugefügt**: [KLV-Revision: Grundversicherung vergütet künftig mehr Leistungen von Hebammen](meldungen/2026/2026-12-01-bag-klv-revision-grundversicherung-verguetet-kuenftig-mehr.md)
