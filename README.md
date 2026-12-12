@@ -1,4 +1,4 @@
-# BD News Wissensbasis (Centris Markt Knowledge)
+# BD Markt Knowledge – Wissensbasis (Centris).
 
 Geprüftes Marktwissen aus der Pipeline `bd-news-briefing` im **Open Knowledge Format (OKF)**:
 Markdown-Dateien mit YAML-Frontmatter, versioniert in Git.
