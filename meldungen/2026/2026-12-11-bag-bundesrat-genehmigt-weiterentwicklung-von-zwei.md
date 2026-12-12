@@ -9,7 +9,7 @@ generated:
   at: "2026-12-12T14:55:37+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-12T15:22:59+01:00"
+  at: "2026-12-12T15:38:41+01:00"
 x-bdmarkt-id: bag-9QX-0A6aEnOk
 x-bdmarkt-fassung: "sha256:b0281cd97818243549b050558f6c4baec203d911673106e62886fab63ffae3f6"
 x-bdmarkt-quelle: bag
@@ -32,12 +32,12 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "3cf7e2d2b7dd"
     register_fassung: "2b87b6274fcb"
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-12"
 ---
 
 # Bundesrat genehmigt Weiterentwicklung von zwei Tarifstrukturen im stationären Bereich
 
-**Handlungsbedarf** · Bundesamt für Gesundheit · 11.12.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/9QX-0A6aEnOk>)
+**Handlungsbedarf** · Bundesamt für Gesundheit · 11.12.2026 · Rechtsetzung · [Originalmeldung](<https://www.admin.ch/de/newnsb/9QX-0A6aEnOk>) · überarbeitet am 12.12.2026
 
 **Hauptentität:** SwissDRG · **Weitere:** prio.swiss, Spitäler, Bund und Kantone · **Themen:** Tarife und Abrechnung mit Leistungserbringern
 
@@ -45,7 +45,7 @@ x-bdmarkt-ueberarbeitet_am:
 
 ## Bedeutung für Centris
 
-- **Produkt**: Die Tarifkataloge und Abrechnungsregeln in den Kernsystemen sowie in E-Claim Plus müssen auf SwissDRG 16.0 und ST Reha 4.0 aktualisiert werden.
+- **Produkt** · von BD überarbeitet: Die Tarifkataloge und Abrechnungsregeln in den Kernsystemen müssen auf SwissDRG 16.0 und ST Reha 4.0 aktualisiert werden.
 - **Betrieb**: Konfiguration, Regressionstests und produktiver Rollout der neuen Tarifversionen zum Jahreswechsel 2026/2027 im laufenden Betrieb.
 - **Risiken**: Fehlerhafte Leistungsprüfung oder Abrechnungsstaus bei Verzögerungen in der Parametrierung oder Bereitstellung der Tarifdateien.
 - **Kosten**: Regulärer Aufwand für jährliche Tarifanpassungen und Testings auf der Swiss Health Platform.
@@ -73,6 +73,13 @@ x-bdmarkt-ueberarbeitet_am:
 **Fakten/Ausgangslage**: Der Bundesrat hat am 11. Dezember 2026 die Weiterentwicklung der stationären Tarifstrukturen SwissDRG (Version 16.0) und ST Reha (Version 4.0) genehmigt. Die Tarifverträge wurden zwischen dem Spitalverband H+ und dem Krankenversichererverband prio.swiss vereinbart.
 
 **Einschätzung**: Es handelt sich um das jährliche regulatorische Tarifupdate für den stationären Bereich, das für IT-Dienstleister Standardprozedere ist. Die Vorlaufzeit von rund einem Jahr erlaubt eine planmässige Umsetzung in den Leistungsprüfungssystemen von Centris.
+
+<details>
+<summary>Begründung von BD</summary>
+
+Tarifstrukturen sind fast immer relevant für Centris
+
+</details>
 
 <details>
 <summary>Originaltext</summary>
