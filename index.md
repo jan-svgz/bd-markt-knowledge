@@ -12,21 +12,6 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 8 Meldungen
-
 # Nach Entität
 
-* Bundesamt für Gesundheit (BAG) - 5 Meldungen
-* SWICA - 2 Meldungen
-* Bund und Kantone - 1 Meldung
-* KVG - 1 Meldung
-* KVV - 1 Meldung
-* SwissDRG - 1 Meldung
-* test-versicheurng - 1 Meldung
-
 # Nach Thema
-
-* Antragsprüfung, Risikoprüfung, Aufnahme - 1 Meldung
-* Bestandsverwaltung, Kundenportale, Apps, Self-Service, Kommunikation mit Versicherten - 1 Meldung
-* Produktentwicklung, Versicherungsmodelle - 1 Meldung
-* Prämieninkasso, Zahlungsausstände, Betreibungen, Prämienverbilligung - 1 Meldung
