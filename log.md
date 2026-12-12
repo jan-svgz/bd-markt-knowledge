@@ -8,3 +8,4 @@
 * **Hinzugefügt**: [KLV-Revision: Grundversicherung vergütet künftig mehr Leistungen von Hebammen](meldungen/2026/2026-12-01-bag-klv-revision-grundversicherung-verguetet-kuenftig-mehr.md)
 * **Hinzugefügt**: [Gesundheitswesen: Neue Regeln bei Referenztarifen, Apotheken und Mutterschaftsleistungen ab 1. Januar 2027](meldungen/2026/2026-11-25-bag-gesundheitswesen-neue-regeln-bei-referenztarifen-apotheken.md)
 * **Hinzugefügt**: [Bundesrat genehmigt erste Revision von TARDOC und Ambulanten Pauschalen](meldungen/2026/2026-11-11-bag-bundesrat-genehmigt-erste-revision-von-tardoc-und-ambulanten.md)
+* **Hinzugefügt**: [Krankenversicherung: Bundesrat schlägt Anpassungsmechanismus für Mindestfranchise vor](meldungen/2026/2026-12-04-bag-krankenversicherung-bundesrat-schlaegt-anpassungsmechanismus.md)
