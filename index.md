@@ -12,16 +12,17 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 8 Meldungen
+* [2026](meldungen/2026/index.md) - 9 Meldungen
 
 # Nach Entität
 
 * Bund und Kantone - 7 Meldungen
 * KVG - 4 Meldungen
-* Bundesamt für Gesundheit (BAG) - 2 Meldungen
+* Bundesamt für Gesundheit (BAG) - 3 Meldungen
+* DigiSanté - 2 Meldungen
+* EPD / EGD - 2 Meldungen
 * KVV - 2 Meldungen
-* DigiSanté - 1 Meldung
-* EPD / EGD - 1 Meldung
+* HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
 * Spitäler - 1 Meldung
 * SwissDRG - 1 Meldung
@@ -31,6 +32,6 @@ Development geprüft.
 
 * Tarife und Abrechnung mit Leistungserbringern - 5 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
-* Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 2 Meldungen
-* eHealth, digitale Programme von Bund und Kantonen - 2 Meldungen
+* Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
+* eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
 * Produktentwicklung, Versicherungsmodelle - 1 Meldung

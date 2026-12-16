@@ -3,6 +3,7 @@
 ## 2026-12-16
 
 * **Hinzugefügt**: [Mindeststandards für IT-Primärsysteme im Gesundheitswesen werden vertieft geprüft](meldungen/2026/2026-12-04-bag-mindeststandards-fuer-it-primaersysteme-im-gesundheitswesen.md)
+* **Hinzugefügt**: [DigiSanté: Fortschritte auf dem Weg zu einem vernetzten Gesundheitswesen](meldungen/2026/2026-11-23-bag-digisante-fortschritte-auf-dem-weg-zu-einem-vernetzten.md)
 
 ## 2026-12-15
 
