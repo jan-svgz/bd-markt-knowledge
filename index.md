@@ -12,26 +12,27 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 9 Meldungen
+* [2026](meldungen/2026/index.md) - 10 Meldungen
 
 # Nach Entität
 
 * Bund und Kantone - 7 Meldungen
+* Bundesamt für Gesundheit (BAG) - 4 Meldungen
 * KVG - 4 Meldungen
-* Bundesamt für Gesundheit (BAG) - 3 Meldungen
 * DigiSanté - 2 Meldungen
 * EPD / EGD - 2 Meldungen
 * KVV - 2 Meldungen
+* TARDOC und ambulante Pauschalen - 2 Meldungen
 * HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
 * Spitäler - 1 Meldung
 * SwissDRG - 1 Meldung
-* TARDOC und ambulante Pauschalen - 1 Meldung
 
 # Nach Thema
 
-* Tarife und Abrechnung mit Leistungserbringern - 5 Meldungen
+* Tarife und Abrechnung mit Leistungserbringern - 6 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
+* Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 1 Meldung
 * Produktentwicklung, Versicherungsmodelle - 1 Meldung
