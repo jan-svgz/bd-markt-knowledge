@@ -5,6 +5,7 @@
 * **Hinzugefügt**: [Mindeststandards für IT-Primärsysteme im Gesundheitswesen werden vertieft geprüft](meldungen/2026/2026-12-04-bag-mindeststandards-fuer-it-primaersysteme-im-gesundheitswesen.md)
 * **Hinzugefügt**: [DigiSanté: Fortschritte auf dem Weg zu einem vernetzten Gesundheitswesen](meldungen/2026/2026-11-23-bag-digisante-fortschritte-auf-dem-weg-zu-einem-vernetzten.md)
 * **Hinzugefügt**: [Monitoring der Kostenentwicklung in der Krankenversicherung](meldungen/2026/2026-11-06-bag-monitoring-der-kostenentwicklung-in-der-krankenversicherung.md)
+* **Hinzugefügt**: [Dritter Monitoringbericht zur Neuregelung der psychologischen Psychotherapie: Kostenanstieg hat sich verlangsamt](meldungen/2026/2026-11-02-bag-dritter-monitoringbericht-zur-neuregelung-der.md)
 
 ## 2026-12-15
 

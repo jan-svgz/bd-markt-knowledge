@@ -12,13 +12,13 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 10 Meldungen
+* [2026](meldungen/2026/index.md) - 11 Meldungen
 
 # Nach Entität
 
 * Bund und Kantone - 7 Meldungen
-* Bundesamt für Gesundheit (BAG) - 4 Meldungen
-* KVG - 4 Meldungen
+* Bundesamt für Gesundheit (BAG) - 5 Meldungen
+* KVG - 5 Meldungen
 * DigiSanté - 2 Meldungen
 * EPD / EGD - 2 Meldungen
 * KVV - 2 Meldungen
@@ -30,7 +30,7 @@ Development geprüft.
 
 # Nach Thema
 
-* Tarife und Abrechnung mit Leistungserbringern - 6 Meldungen
+* Tarife und Abrechnung mit Leistungserbringern - 7 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
