@@ -8,8 +8,8 @@ generated:
   by: "process:gemini-3.8-flash"
   at: "2026-12-12T14:55:31+01:00"
 verified:
-  by: "human:Jan Scheidegger"
-  at: "2026-12-15T13:50:52+01:00"
+  by: "human:Ramona Elmer"
+  at: "2026-12-17T13:59:25+01:00"
 x-bdmarkt-id: bag--AD61Bqi3YTo
 x-bdmarkt-fassung: "sha256:360d86e9eec3d0244b24aaa66d251718bc201103e4413cbb111ee4ec290b9685"
 x-bdmarkt-quelle: bag
@@ -31,16 +31,16 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "3cf7e2d2b7dd"
     register_fassung: "2b87b6274fcb"
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-17"
 ---
 
 # Bundesrat will Massnahmen zur Bekämpfung von Arzneimittelverschwendung weiterführen
 
-**Information** · Bundesamt für Gesundheit · 11.12.2026 · Studie/Bericht · [Originalmeldung](<https://www.admin.ch/de/newnsb/-AD61Bqi3YTo>)
+**Information** · Bundesamt für Gesundheit · 11.12.2026 · Studie/Bericht · [Originalmeldung](<https://www.admin.ch/de/newnsb/-AD61Bqi3YTo>) · überarbeitet am 17.12.2026
 
 **Hauptentität:** Bundesamt für Gesundheit (BAG) · **Weitere:** Bund und Kantone, KVG · **Themen:** eHealth, digitale Programme von Bund und Kantonen; Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen
 
-> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 15.12.2026 durch Jan Scheidegger.
+> KI-Aufbereitung (gemini-3.8-flash), von BD geprüft am 17.12.2026 durch Ramona Elmer.
 
 ## Bedeutung für Centris
 
@@ -71,6 +71,13 @@ x-bdmarkt-ueberarbeitet_am:
 ## Verlinkte Dokumente
 
 - <https://www.bag.admin.ch/de/bundesratsberichte>
+
+<details>
+<summary>Begründung von BD</summary>
+
+huhu
+
+</details>
 
 <details>
 <summary>Originaltext</summary>

@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-17
+
+* **Überarbeitet**: [Bundesrat will Massnahmen zur Bekämpfung von Arzneimittelverschwendung weiterführen](meldungen/2026/2026-12-11-bag-bundesrat-will-massnahmen-zur-bekaempfung-von.md)
+
 ## 2026-12-16
 
 * **Hinzugefügt**: [Mindeststandards für IT-Primärsysteme im Gesundheitswesen werden vertieft geprüft](meldungen/2026/2026-12-04-bag-mindeststandards-fuer-it-primaersysteme-im-gesundheitswesen.md)
