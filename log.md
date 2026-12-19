@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-19
+
+* **Hinzugefügt**: [Gesundheitswesen: Bundesrat legt Kostenziele für 2028 bis 2031 fest](meldungen/2026/2026-12-18-bag-gesundheitswesen-bundesrat-legt-kostenziele-fuer-2028-bis.md)
+
 ## 2026-12-17
 
 * **Überarbeitet**: [Bundesrat will Massnahmen zur Bekämpfung von Arzneimittelverschwendung weiterführen](meldungen/2026/2026-12-11-bag-bundesrat-will-massnahmen-zur-bekaempfung-von.md)

@@ -12,13 +12,13 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 11 Meldungen
+* [2026](meldungen/2026/index.md) - 12 Meldungen
 
 # Nach Entität
 
-* Bund und Kantone - 7 Meldungen
-* Bundesamt für Gesundheit (BAG) - 5 Meldungen
-* KVG - 5 Meldungen
+* Bund und Kantone - 8 Meldungen
+* Bundesamt für Gesundheit (BAG) - 6 Meldungen
+* KVG - 6 Meldungen
 * DigiSanté - 2 Meldungen
 * EPD / EGD - 2 Meldungen
 * KVV - 2 Meldungen
@@ -34,5 +34,6 @@ Development geprüft.
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
-* Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 1 Meldung
+* Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
+* Aufsicht, Reporting, Compliance-Vorgaben - 1 Meldung
 * Produktentwicklung, Versicherungsmodelle - 1 Meldung
