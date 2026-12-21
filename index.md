@@ -17,8 +17,8 @@ Development geprüft.
 # Nach Entität
 
 * Bund und Kantone - 8 Meldungen
-* Bundesamt für Gesundheit (BAG) - 6 Meldungen
 * KVG - 6 Meldungen
+* Bundesamt für Gesundheit (BAG) - 5 Meldungen
 * FINMA - 4 Meldungen
 * EPD / EGD - 3 Meldungen
 * Spitäler - 3 Meldungen

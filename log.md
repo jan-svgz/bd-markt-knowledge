@@ -12,6 +12,7 @@
 * **Hinzugefügt**: [KI-Governance im Spital](meldungen/2026/2026-11-17-pwc-ki-governance-im-spital.md)
 * **Hinzugefügt**: [Aufsicht über Versicherungsvermittler: Mehraufwand für den Kundenschutz](meldungen/2026/2026-11-23-finma-aufsicht-ueber-versicherungsvermittler-mehraufwand-fuer-den.md)
 * **Hinzugefügt**: [Haustierversicherung in der Schweiz: Von einem Nischenprodukt zu einer strategischen Option für Krankenversicherer](meldungen/2026/2026-11-12-deloitte-haustierversicherung-in-der-schweiz-von-einem-nischenprodukt.md)
+* **Überarbeitet**: [Gesundheitswesen: Bundesrat legt Kostenziele für 2028 bis 2031 fest](meldungen/2026/2026-12-18-bag-gesundheitswesen-bundesrat-legt-kostenziele-fuer-2028-bis.md)
 
 ## 2026-12-19
 
