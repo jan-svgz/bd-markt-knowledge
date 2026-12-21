@@ -9,7 +9,7 @@ generated:
   at: "2026-12-21T07:00:19+01:00"
 verified:
   by: "human:Jan Scheidegger"
-  at: "2026-12-21T07:29:13+01:00"
+  at: "2026-12-21T19:35:43+01:00"
 x-bdmarkt-id: kpmg-ch-de-branchen-versicherungen-insurance-insights-2026-11-12
 x-bdmarkt-fassung: "sha256:422b4a4826f171bbb57f6376b33ffd3f7f263b8eeaaf5b5cea0523deb8f83866"
 x-bdmarkt-quelle: kpmg
@@ -21,7 +21,7 @@ x-bdmarkt-themenfelder: [insurtech_innovation, produkte_tarifierung]
 x-bdmarkt-fristen:
 - datum: "2027-06-15"
   beschreibung: "FINMA-Empfehlung für beaufsichtigte Institute, spätestens bis Mitte 2027 über eine PQC-Roadmap (Post-Quanten-Kryptografie) zu verfügen."
-x-bdmarkt-relevanz_typ: Handlungsbedarf
+x-bdmarkt-relevanz_typ: Risiko
 x-bdmarkt-verlinkte_dokumente:
 - "https://kpmg.com/content/dam/kpmgsites/ch/pdf/insurance-insights-2026-quantum-computing.pdf.coredownload.inline.pdf"
 - "https://kpmg.com/ch/de/misc/generic-contact-page.html"
@@ -34,12 +34,12 @@ x-bdmarkt-ki:
     modell: gemini-3.8-flash
     prompt_fassung: "3cf7e2d2b7dd"
     register_fassung: "2b87b6274fcb"
-x-bdmarkt-ueberarbeitet_am:
+x-bdmarkt-ueberarbeitet_am: "2026-12-21"
 ---
 
 # Quantencomputing: Chancen und Risiken für die Versicherungsbranche
 
-**Handlungsbedarf** · KPMG Schweiz · 12.11.2026 · Studie/Bericht · [Originalmeldung](<https://kpmg.com/ch/de/branchen/versicherungen/insurance-insights.html>)
+**Risiko** (von BD überarbeitet) · KPMG Schweiz · 12.11.2026 · Studie/Bericht · [Originalmeldung](<https://kpmg.com/ch/de/branchen/versicherungen/insurance-insights.html>) · überarbeitet am 21.12.2026
 
 **Hauptentität:** KPMG · **Themen:** Insurtech, Startups, Innovationsprogramme, Forschung; Produktentwicklung, Versicherungsmodelle (von BD überarbeitet)
 
