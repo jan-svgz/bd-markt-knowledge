@@ -12,7 +12,7 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 14 Meldungen
+* [2026](meldungen/2026/index.md) - 15 Meldungen
 
 # Nach Entität
 
@@ -25,6 +25,7 @@ Development geprüft.
 * KVV - 2 Meldungen
 * TARDOC und ambulante Pauschalen - 2 Meldungen
 * HL7 FHIR - 1 Meldung
+* KPMG - 1 Meldung
 * prio.swiss - 1 Meldung
 * Spitäler - 1 Meldung
 * SwissDRG - 1 Meldung
@@ -36,6 +37,7 @@ Development geprüft.
 * Aufsicht, Reporting, Compliance-Vorgaben - 3 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
+* Produktentwicklung, Versicherungsmodelle - 3 Meldungen
 * Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
-* Produktentwicklung, Versicherungsmodelle - 2 Meldungen
+* Insurtech, Startups, Innovationsprogramme, Forschung - 1 Meldung
 * Künstliche Intelligenz, Machine Learning, generative KI - 1 Meldung
