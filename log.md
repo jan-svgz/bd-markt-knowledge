@@ -11,6 +11,7 @@
 * **Hinzugefügt**: [The AI-Assisted Insurance Advisor](meldungen/2026/2026-11-23-bcg-the-ai-assisted-insurance-advisor.md)
 * **Hinzugefügt**: [KI-Governance im Spital](meldungen/2026/2026-11-17-pwc-ki-governance-im-spital.md)
 * **Hinzugefügt**: [Aufsicht über Versicherungsvermittler: Mehraufwand für den Kundenschutz](meldungen/2026/2026-11-23-finma-aufsicht-ueber-versicherungsvermittler-mehraufwand-fuer-den.md)
+* **Hinzugefügt**: [Haustierversicherung in der Schweiz: Von einem Nischenprodukt zu einer strategischen Option für Krankenversicherer](meldungen/2026/2026-11-12-deloitte-haustierversicherung-in-der-schweiz-von-einem-nischenprodukt.md)
 
 ## 2026-12-19
 

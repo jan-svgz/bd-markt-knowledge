@@ -12,7 +12,7 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 21 Meldungen
+* [2026](meldungen/2026/index.md) - 22 Meldungen
 
 # Nach Entität
 
@@ -22,15 +22,18 @@ Development geprüft.
 * FINMA - 4 Meldungen
 * EPD / EGD - 3 Meldungen
 * Spitäler - 3 Meldungen
+* Deloitte - 2 Meldungen
 * DigiSanté - 2 Meldungen
 * KPMG - 2 Meldungen
 * KVV - 2 Meldungen
 * PwC - 2 Meldungen
 * TARDOC und ambulante Pauschalen - 2 Meldungen
 * Boston Consulting Group (BCG) - 1 Meldung
-* Deloitte - 1 Meldung
+* Helsana - 1 Meldung
 * HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
+* Sanitas - 1 Meldung
+* SWICA - 1 Meldung
 * SwissDRG - 1 Meldung
 
 # Nach Thema
@@ -40,8 +43,8 @@ Development geprüft.
 * Aufsicht, Reporting, Compliance-Vorgaben - 5 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 4 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 4 Meldungen
+* Produktentwicklung, Versicherungsmodelle - 4 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
-* Produktentwicklung, Versicherungsmodelle - 3 Meldungen
 * Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
 * Hosting, Cloud, Outsourcing, IT-Betrieb - 2 Meldungen
 * Vertrieb, Vermittler, Akquisition, Wechselphase, Vergleichsdienste - 2 Meldungen
