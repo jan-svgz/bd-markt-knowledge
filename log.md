@@ -7,6 +7,7 @@
 * **Hinzugefügt**: [Quantencomputing: Chancen und Risiken für die Versicherungsbranche](meldungen/2026/2026-11-12-kpmg-quantencomputing-chancen-und-risiken-fuer-die.md)
 * **Hinzugefügt**: [Digitale Transformation im Gesundheitswesen](meldungen/2026/2026-12-18-kpmg-digitale-transformation-im-gesundheitswesen.md)
 * **Hinzugefügt**: [The Risk Agenda for Assurance Functions 2027](meldungen/2026/2026-12-10-pwc-the-risk-agenda-for-assurance-functions-2027.md)
+* **Hinzugefügt**: [Technology Strategy in insurance - Why boards and executive teams need to revisit their choices now](meldungen/2026/2026-12-03-deloitte-technology-strategy-in-insurance-why-boards-and-executive.md)
 
 ## 2026-12-19
 
