@@ -6,6 +6,7 @@
 * **Hinzugefügt**: [FINMA beschliesst Massnahmen zur Entlastung der Beaufsichtigten](meldungen/2026/2026-11-18-finma-finma-beschliesst-massnahmen-zur-entlastung-der.md)
 * **Hinzugefügt**: [Quantencomputing: Chancen und Risiken für die Versicherungsbranche](meldungen/2026/2026-11-12-kpmg-quantencomputing-chancen-und-risiken-fuer-die.md)
 * **Hinzugefügt**: [Digitale Transformation im Gesundheitswesen](meldungen/2026/2026-12-18-kpmg-digitale-transformation-im-gesundheitswesen.md)
+* **Hinzugefügt**: [The Risk Agenda for Assurance Functions 2027](meldungen/2026/2026-12-10-pwc-the-risk-agenda-for-assurance-functions-2027.md)
 
 ## 2026-12-19
 
