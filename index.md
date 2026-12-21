@@ -12,7 +12,7 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 12 Meldungen
+* [2026](meldungen/2026/index.md) - 13 Meldungen
 
 # Nach Entität
 
@@ -23,6 +23,7 @@ Development geprüft.
 * EPD / EGD - 2 Meldungen
 * KVV - 2 Meldungen
 * TARDOC und ambulante Pauschalen - 2 Meldungen
+* FINMA - 1 Meldung
 * HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
 * Spitäler - 1 Meldung
@@ -34,6 +35,7 @@ Development geprüft.
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 3 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 3 Meldungen
+* Aufsicht, Reporting, Compliance-Vorgaben - 2 Meldungen
 * Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
-* Aufsicht, Reporting, Compliance-Vorgaben - 1 Meldung
+* Künstliche Intelligenz, Machine Learning, generative KI - 1 Meldung
 * Produktentwicklung, Versicherungsmodelle - 1 Meldung

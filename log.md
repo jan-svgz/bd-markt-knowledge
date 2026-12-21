@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-21
+
+* **Hinzugefügt**: [FINMA Risikomonitor 2026 – Eine Risikolandschaft im Wandel](meldungen/2026/2026-12-02-finma-finma-risikomonitor-2026-eine-risikolandschaft-im-wandel.md)
+
 ## 2026-12-19
 
 * **Hinzugefügt**: [Gesundheitswesen: Bundesrat legt Kostenziele für 2028 bis 2031 fest](meldungen/2026/2026-12-18-bag-gesundheitswesen-bundesrat-legt-kostenziele-fuer-2028-bis.md)
