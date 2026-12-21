@@ -9,6 +9,7 @@
 * **Hinzugefügt**: [The Risk Agenda for Assurance Functions 2027](meldungen/2026/2026-12-10-pwc-the-risk-agenda-for-assurance-functions-2027.md)
 * **Hinzugefügt**: [Technology Strategy in insurance - Why boards and executive teams need to revisit their choices now](meldungen/2026/2026-12-03-deloitte-technology-strategy-in-insurance-why-boards-and-executive.md)
 * **Hinzugefügt**: [The AI-Assisted Insurance Advisor](meldungen/2026/2026-11-23-bcg-the-ai-assisted-insurance-advisor.md)
+* **Hinzugefügt**: [KI-Governance im Spital](meldungen/2026/2026-11-17-pwc-ki-governance-im-spital.md)
 
 ## 2026-12-19
 
