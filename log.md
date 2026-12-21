@@ -3,6 +3,7 @@
 ## 2026-12-21
 
 * **Hinzugefügt**: [FINMA Risikomonitor 2026 – Eine Risikolandschaft im Wandel](meldungen/2026/2026-12-02-finma-finma-risikomonitor-2026-eine-risikolandschaft-im-wandel.md)
+* **Hinzugefügt**: [FINMA beschliesst Massnahmen zur Entlastung der Beaufsichtigten](meldungen/2026/2026-11-18-finma-finma-beschliesst-massnahmen-zur-entlastung-der.md)
 
 ## 2026-12-19
 
