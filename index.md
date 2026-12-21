@@ -12,15 +12,15 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 20 Meldungen
+* [2026](meldungen/2026/index.md) - 21 Meldungen
 
 # Nach Entität
 
 * Bund und Kantone - 8 Meldungen
 * Bundesamt für Gesundheit (BAG) - 6 Meldungen
 * KVG - 6 Meldungen
+* FINMA - 4 Meldungen
 * EPD / EGD - 3 Meldungen
-* FINMA - 3 Meldungen
 * Spitäler - 3 Meldungen
 * DigiSanté - 2 Meldungen
 * KPMG - 2 Meldungen
@@ -37,16 +37,16 @@ Development geprüft.
 
 * Tarife und Abrechnung mit Leistungserbringern - 7 Meldungen
 * Künstliche Intelligenz, Machine Learning, generative KI - 6 Meldungen
-* Aufsicht, Reporting, Compliance-Vorgaben - 4 Meldungen
+* Aufsicht, Reporting, Compliance-Vorgaben - 5 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 4 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 4 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Produktentwicklung, Versicherungsmodelle - 3 Meldungen
 * Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
 * Hosting, Cloud, Outsourcing, IT-Betrieb - 2 Meldungen
+* Vertrieb, Vermittler, Akquisition, Wechselphase, Vergleichsdienste - 2 Meldungen
 * Datenschutz, Datenbearbeitung, Einwilligungen - 1 Meldung
 * Fachkräfte, Organisation, Arbeitsmodelle bei Versicherern - 1 Meldung
 * Insurtech, Startups, Innovationsprogramme, Forschung - 1 Meldung
 * Prozessautomatisierung, Dunkelverarbeitung, RPA - 1 Meldung
-* Vertrieb, Vermittler, Akquisition, Wechselphase, Vergleichsdienste - 1 Meldung
 * Verwaltungs- und IT-Kosten der Versicherer, Effizienz - 1 Meldung
