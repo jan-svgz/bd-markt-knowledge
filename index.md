@@ -12,7 +12,7 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 18 Meldungen
+* [2026](meldungen/2026/index.md) - 19 Meldungen
 
 # Nach Entität
 
@@ -26,6 +26,7 @@ Development geprüft.
 * KVV - 2 Meldungen
 * Spitäler - 2 Meldungen
 * TARDOC und ambulante Pauschalen - 2 Meldungen
+* Boston Consulting Group (BCG) - 1 Meldung
 * Deloitte - 1 Meldung
 * HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
@@ -35,14 +36,16 @@ Development geprüft.
 # Nach Thema
 
 * Tarife und Abrechnung mit Leistungserbringern - 7 Meldungen
+* Künstliche Intelligenz, Machine Learning, generative KI - 5 Meldungen
 * Aufsicht, Reporting, Compliance-Vorgaben - 4 Meldungen
 * Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 4 Meldungen
 * eHealth, digitale Programme von Bund und Kantonen - 4 Meldungen
-* Künstliche Intelligenz, Machine Learning, generative KI - 4 Meldungen
 * Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
 * Produktentwicklung, Versicherungsmodelle - 3 Meldungen
 * Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
 * Fachkräfte, Organisation, Arbeitsmodelle bei Versicherern - 1 Meldung
 * Hosting, Cloud, Outsourcing, IT-Betrieb - 1 Meldung
 * Insurtech, Startups, Innovationsprogramme, Forschung - 1 Meldung
+* Prozessautomatisierung, Dunkelverarbeitung, RPA - 1 Meldung
+* Vertrieb, Vermittler, Akquisition, Wechselphase, Vergleichsdienste - 1 Meldung
 * Verwaltungs- und IT-Kosten der Versicherer, Effizienz - 1 Meldung
