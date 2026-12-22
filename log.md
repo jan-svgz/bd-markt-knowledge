@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-22
+
+* **Hinzugefügt**: [EDÖB und privatim aktualisieren Leitfaden zum Datenschutz bei Wahlen und Abstimmungen und thematisieren KI und Deepfakes](meldungen/2026/2026-12-21-edoeb-edoeb-und-privatim-aktualisieren-leitfaden-zum-datenschutz.md)
+
 ## 2026-12-21
 
 * **Hinzugefügt**: [FINMA Risikomonitor 2026 – Eine Risikolandschaft im Wandel](meldungen/2026/2026-12-02-finma-finma-risikomonitor-2026-eine-risikolandschaft-im-wandel.md)
