@@ -12,7 +12,7 @@ Development geprüft.
 
 # Nach Jahr
 
-* [2026](meldungen/2026/index.md) - 24 Meldungen
+* [2026](meldungen/2026/index.md) - 23 Meldungen
 
 # Nach Entität
 
@@ -29,8 +29,6 @@ Development geprüft.
 * PwC - 2 Meldungen
 * TARDOC und ambulante Pauschalen - 2 Meldungen
 * Boston Consulting Group (BCG) - 1 Meldung
-* DSG - 1 Meldung
-* EDÖB - 1 Meldung
 * Helsana - 1 Meldung
 * HL7 FHIR - 1 Meldung
 * prio.swiss - 1 Meldung
@@ -40,18 +38,18 @@ Development geprüft.
 
 # Nach Thema
 
-* Künstliche Intelligenz, Machine Learning, generative KI - 7 Meldungen
-* Tarife und Abrechnung mit Leistungserbringern - 7 Meldungen
-* Aufsicht, Reporting, Compliance-Vorgaben - 6 Meldungen
-* Produktentwicklung, Versicherungsmodelle - 5 Meldungen
-* Datenaustausch, Schnittstellen, Interoperabilität zwischen Akteuren - 4 Meldungen
-* eHealth, digitale Programme von Bund und Kantonen - 4 Meldungen
-* Rechnungsprüfung, Leistungsbearbeitung, Kostengutsprachen, Rückforderungen - 4 Meldungen
-* Datenschutz, Datenbearbeitung, Einwilligungen - 2 Meldungen
-* Finanzierung im Gesundheitswesen, EFAS, Kostenteiler Kantone/Versicherer, Risikoausgleich - 2 Meldungen
-* Hosting, Cloud, Outsourcing, IT-Betrieb - 2 Meldungen
-* Vertrieb, Vermittler, Akquisition, Wechselphase, Vergleichsdienste - 2 Meldungen
-* Fachkräfte, Organisation, Arbeitsmodelle bei Versicherern - 1 Meldung
-* Insurtech, Startups, Innovationsprogramme, Forschung - 1 Meldung
-* Prozessautomatisierung, Dunkelverarbeitung, RPA - 1 Meldung
-* Verwaltungs- und IT-Kosten der Versicherer, Effizienz - 1 Meldung
+* Tarife &amp; Abrechnung - 7 Meldungen
+* Aufsicht &amp; Compliance - 6 Meldungen
+* Künstliche Intelligenz - 6 Meldungen
+* Produkte &amp; Tarifierung - 5 Meldungen
+* Datenaustausch &amp; Interoperabilität - 4 Meldungen
+* Digitalisierung Gesundheitswesen - 4 Meldungen
+* Leistungsprüfung - 4 Meldungen
+* Cloud &amp; Betrieb - 2 Meldungen
+* Finanzierung Gesundheitswesen - 2 Meldungen
+* Vertrieb - 2 Meldungen
+* Automatisierung - 1 Meldung
+* Datenschutz - 1 Meldung
+* Fachkräfte &amp; Organisation - 1 Meldung
+* InsurTech &amp; Innovation - 1 Meldung
+* Verwaltungs- &amp; IT-Kosten - 1 Meldung
