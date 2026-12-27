@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 2026-12-27
+
+* **Hinzugefügt**: [Tarif 550: Neue Tarifstruktur ab 1. April 2027 anwenden](meldungen/2026/2026-12-24-forum-datenaustausch-tarif-550-neue-tarifstruktur-ab-1-april-2027-anwenden.md)
+
 ## 2026-12-23
 
 * **Entfernt**: EDÖB und privatim aktualisieren Leitfaden zum Datenschutz bei Wahlen und Abstimmungen und thematisieren KI und Deepfakes (meldungen/2026/2026-12-21-edoeb-edoeb-und-privatim-aktualisieren-leitfaden-zum-datenschutz.md)
